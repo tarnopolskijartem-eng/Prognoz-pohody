@@ -22,6 +22,13 @@ Click the add source button to enter a link to any other favorite weather site, 
 
 Download file: https://github.com/tarnopolskijartem-eng/Prognoz-pohody
 
+Link to check in VirusTotal:
+
+APK:
+https://www.virustotal.com/gui/file/4f9b27730eb64def991d60e2bfb5f2f33a92b95985c23e6d8c34e307d0fc2d9c?nocache=1
+EXE:
+
+
 💬 Feedback:
 
 The project is under development, so your feedback, ideas for improvement or bug reports are very important to me. Write here in the comments!
@@ -58,6 +65,12 @@ P.S.: If you share this project, please provide not files, but links to GitHub
 🛠️ Посилання:
 
 Завантажити файл: https://github.com/tarnopolskijartem-eng/Prognoz-pohody
+
+Посилання для перевірки у VirusTotal:
+
+APK:
+https://www.virustotal.com/gui/file/4f9b27730eb64def991d60e2bfb5f2f33a92b95985c23e6d8c34e307d0fc2d9c?nocache=1
+EXE:
 
 💬 Зворотний зв'язок:
 
